@@ -1,0 +1,2 @@
+snapshot_ts_utc,status,changed,raw_sha256,bytes,n_rows,n_observations,raw_path,error
+2026-12-01T04:38:28Z,ok,1,e6aa3401b45110b0d3ad2212fc21b5ae85a666efc67160dd3635e0b06a1aa77f,48432,11,121,raw/2026/12/2026-12-01T043828Z.html,
